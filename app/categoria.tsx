@@ -19,7 +19,7 @@ export default function Categoria() {
 
   return (
     <View className="flex-1 px-4 bg-white pt-4">
-      <View className="flex-row items-center  mt-4">
+      <View className="flex-row items-center  mt-6">
         <Link href="/home" asChild>
           <TouchableOpacity className="active:opacity-80">
             <Image
