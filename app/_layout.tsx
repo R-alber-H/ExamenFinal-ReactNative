@@ -27,6 +27,7 @@ function AppContent() {
             <Stack.Screen name="perfil" />
             <Stack.Screen name="historial" />
             <Stack.Screen name="cargando" />
+            <Stack.Screen name="acercaDe" />
           </Stack>
           <Toast />
         </SQLiteProvider>
