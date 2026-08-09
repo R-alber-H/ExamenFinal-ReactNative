@@ -1,12 +1,18 @@
 import { AuthProvider } from "@/context/AuthContext";
 import { CarritoProvider } from "@/context/CarritoContext";
+import { NetworkProvider, useNetwork } from "@/context/NetworkContext";
 import "@/global.css";
 import { Stack } from "expo-router";
 import { SQLiteProvider } from "expo-sqlite";
 import { inicializarBaseDatos } from '../infrastructure/database/database';
 import Toast from 'react-native-toast-message';
+import  SinConexion  from "../components/sin_conexion";
 
-export default function RootLayout() {
+function AppContent() {
+  const { isConnected } = useNetwork();
+
+ if (!isConnected) return <SinConexion />
+
   return (
     <AuthProvider>
       <CarritoProvider>
@@ -25,5 +31,13 @@ export default function RootLayout() {
         </SQLiteProvider>
       </CarritoProvider>
     </AuthProvider>
+  );
+}
+
+export default function RootLayout() {
+  return (
+    <NetworkProvider>
+      <AppContent />
+    </NetworkProvider>
   );
 }
