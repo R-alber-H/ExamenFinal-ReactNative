@@ -27,7 +27,7 @@ export default function Login() {
     if (!validarFormularioCompleto()) return;
     const resultado = await login({ email, password });
     if (resultado.conExito) {
-      router.replace('/home');
+      router.replace('/cargando');
     } else {
       mostrarError("Acceso denegado", resultado.mensaje);
     }

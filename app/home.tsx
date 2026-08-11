@@ -21,11 +21,15 @@ export default function Home() {
       <ScrollView className="pt-2" showsVerticalScrollIndicator={false}>
 
         <View className="flex-row items-center justify-between mb-4 px-4 mt-4">
-          <Image
+          <Link href="/acercaDe" asChild>
+          <TouchableOpacity className="active:opacity-80">
+            <Image
             source={require("../assets/logo_funko_2.png")}
             className="w-40 h-12"
             resizeMode="contain"
           />
+          </TouchableOpacity>
+          </Link>
 
           {usuarioActual ? (
             <View className="flex-row items-center gap-3">
