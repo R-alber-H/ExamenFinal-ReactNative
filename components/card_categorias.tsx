@@ -5,7 +5,7 @@ const COLOR_MAP: Record<string, string> = {
   orange: 'bg-orange-500 border-orange-200',
   blue: 'bg-amber-400 border-amber-200',
   red: 'bg-red-500 border-red-200',
-  emerald: 'bg-emerald-400 border-emerald-200',
+  emerald: 'bg-black border-black-600',
 };
 
 export default function CardCategoria({ data }: any) {
